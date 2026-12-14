@@ -29,9 +29,10 @@ INFO = [
     ("title", "alfredo@avocado911"),
     ("rule", "-" * 18),
     ("Study", "Software Engineering (Cybersec) @ U-tad"),
-    ("Focus", "malware development"),
-    ("Also", "pentesting · malware analysis"),
-    ("Langs", "C · C++ · Java · Python · JS"),
+    ("Focus", "pentesting · malware development"),
+    ("Also", "software development · malware analysis"),
+    ("Langs", "C · C++ · Java · Python"),
+    ("Cloud", "AWS (EC2 · Lambda · RDS · S3)"),
     ("Certs", "eJPT ✓ · CPTS (in progress)"),
     ("OS", "Arch Linux · Hyprland"),
     ("Editor", "Neovim · zsh"),
@@ -238,7 +239,7 @@ def build(path, static):
 
     head = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
             f'font-family="{FONT}" role="img" aria-label="Terminal running fastfetch: Alfredo Muñoz, '
-            f'Software Engineering (Cybersecurity) student focused on malware development">')
+            f'Software Engineering (Cybersecurity) student focused on pentesting and malware development">')
     return head + "".join(svg.parts) + "</svg>\n"
 
 

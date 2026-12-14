@@ -1,17 +1,18 @@
 # Alfredo Muñoz
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminal running fastfetch: Alfredo Muñoz, Software Engineering (Cybersecurity) student focused on malware development" width="100%">
+  <img src="assets/terminal.svg" alt="Terminal running fastfetch: Alfredo Muñoz, Software Engineering (Cybersecurity) student focused on pentesting and malware development" width="100%">
 </p>
 
 Software Engineering (Cybersecurity) student at U-tad, Madrid · class of 2028.
 
-I write malware to understand it. My focus is **malware development**, with pentesting and malware analysis around it (analysis always next to development, never on its own).
+I write malware to understand it. My focus is **pentesting** and **malware development**, with software development and malware analysis around them (analysis always next to development, never on its own).
 
 ## What I work with
 
 - **C and C++**, my favourites: memory, pointers, the stack, and what the machine really does.
-- **Java**, for object-oriented design. **Python** and **JavaScript** for everything else.
+- **Java**, for object-oriented design. **Python** for scripting and tooling.
+- **AWS**: EC2, Lambda, RDS and S3, deployed by hand.
 - **Linux**: Arch, Hyprland, Neovim and zsh, all kept in a dotfiles repo.
 
 ## Certifications
