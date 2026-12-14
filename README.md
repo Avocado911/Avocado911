@@ -1,5 +1,9 @@
 # Alfredo Muñoz
 
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal running fastfetch: Alfredo Muñoz, Software Engineering (Cybersecurity) student focused on malware development" width="100%">
+</p>
+
 Software Engineering (Cybersecurity) student at U-tad, Madrid · class of 2028.
 
 I write malware to understand it. My focus is **malware development**, with pentesting and malware analysis around it (analysis always next to development, never on its own).
